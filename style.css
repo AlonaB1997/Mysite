@@ -1,0 +1,276 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: url("./images/background.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    position: relative;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(42, 77, 105, 0.65);
+}
+
+header .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 1.3rem;
+    margin-top: 15px;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: #ffd700;
+    color: #2a4d69;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #ffb400;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #2a4d69;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: #ffd700;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.service-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    flex: 1 1 300px;
+    max-width: 320px;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.service-card .content {
+    padding: 20px;
+    text-align: center;
+}
+
+.service-card h3 {
+    margin-top: 0;
+    color: #2a4d69;
+}
+
+.pricing-plans {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.plan {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    flex: 1 1 280px;
+    max-width: 320px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.plan:hover {
+    transform: translateY(-8px);
+}
+
+.plan h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #2a4d69;
+}
+
+.plan .price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #ffd700;
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.plan ul li {
+    margin: 10px 0;
+}
+
+.plan-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #2a4d69;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: #1d3557;
+}
+
+.featured {
+    border: 3px solid #ffd700;
+    transform: scale(1.05);
+}
+
+form {background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 650px;
+    margin: auto;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #2a4d69;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+form button {
+    margin-top: 20px;
+    background: #2a4d69;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #1d3557;
+}
+
+.contacts {
+    background: #fefefe;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.contacts h3 {
+    color: #2a4d69;
+    margin-bottom: 20px;
+}
+
+.contacts p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+}
+
+footer {
+    background: #2a4d69;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
